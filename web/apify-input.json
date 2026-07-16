@@ -1,0 +1,8 @@
+{
+  "_comentario": "Pegá aquí el JSON de Input de tu run que SÍ funcionó en Apify (pestaña del run → Input → ver como JSON). Esto garantiza que el botón use exactamente la misma configuración. Los campos abajo son un ejemplo basado en el actor apify/facebook-marketplace-scraper.",
+  "startUrls": [
+    { "url": "https://www.facebook.com/marketplace/santacruzdelasierra/search/?query=iphone&locale=es_LA" }
+  ],
+  "maxItems": 100,
+  "deepScrape": true
+}

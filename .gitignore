@@ -1,0 +1,30 @@
+# Credenciales — NUNCA subir
+.env
+.env.*
+!.env.example
+!.env.local.example
+**/.env
+**/cookies.json
+
+# Datos scrapeados (pueden ser pesados / privados)
+scraper/output/*.json
+scraper/session/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / Next.js
+node_modules/
+web/.next/
+web/out/
+web/.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config local de Claude Code
+.claude/
