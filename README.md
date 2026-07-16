@@ -1,8 +1,8 @@
-# 📱 iPhone Marketplace Intelligence — Santa Cruz & Cochabamba
+# iPhone Marketplace Intelligence — Santa Cruz & Cochabamba
 
 Plataforma de inteligencia de precios para el mercado de iPhones usados en Bolivia (Facebook Marketplace). Construida para resolver un problema real de negocio: **comparar el precio de reventa del mercado contra el costo de cada proveedor antes de comprar**, maximizando el margen por unidad en un negocio de importación y venta mayorista de smartphones.
 
-**[🔗 Ver la app en vivo](https://iphone-scz.vercel.app)**
+**[Ver la app en vivo](https://iphone-scz.vercel.app)**
 
 ## Qué resuelve
 
@@ -27,7 +27,7 @@ Los vendedores en Facebook Marketplace publican precios en texto libre, sin estr
 - Dashboard con KPIs, distribución por modelo, rango de precios (min/prom/máx) por variante
 - Regresión lineal batería-vs-precio con coeficiente de determinación (R²) para medir la fuerza de la relación
 - Comparación de precio por tipo de SIM (eSIM / chip físico / híbrido)
-- Normalización de colores oficiales por modelo (traducciones y errores → nombre oficial de Apple)
+- Normalización de colores oficiales por modelo (traducciones y errores nombre oficial de Apple)
 - Filtro geográfico multi-ciudad
 - Importación de datos externos (Excel/CSV/JSON) con detección automática de formato y de-duplicación por URL
 
